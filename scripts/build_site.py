@@ -321,6 +321,8 @@ shutil.copytree(os.path.join(ROOT, 'media/og'), os.path.join(OUT, 'og'), dirs_ex
 shutil.copytree(os.path.join(ROOT, 'media/thumbs'), os.path.join(OUT, 'thumbs'))
 if os.path.isdir(os.path.join(ROOT, 'media/audio')): shutil.copytree(os.path.join(ROOT, 'media/audio'), os.path.join(OUT, 'audio'))
 shutil.copy(os.path.join(ROOT, 'scripts/site.js'), os.path.join(OUT, 'site.js'))
+# AI kits: plain-text files people hand to their AI. Unlisted (no links, not in the sitemap, noindex header).
+if os.path.isdir(os.path.join(ROOT, 'media/kits')): shutil.copytree(os.path.join(ROOT, 'media/kits'), os.path.join(OUT, 'kits'))
 from PIL import Image, ImageOps
 ImageOps.fit(Image.open(os.path.join(ROOT, 'baseline/img/p-meditations-on-ogha-pooge.jpg')).convert('RGB'), (1200, 630), Image.LANCZOS).save(os.path.join(OUT, 'og/default.jpg'), 'JPEG', quality=84)
 open(os.path.join(OUT, 'favicon.svg'), 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#242852"/><text x="32" y="45" font-family="Georgia,serif" font-size="40" font-style="italic" text-anchor="middle" fill="#ACCBF9">A</text></svg>')
@@ -333,7 +335,7 @@ urls = [ROUTES[k] for k in META] + ['/privacy-policy/'] + [f'/category/{s}/' for
 sm = ''.join(f'<url><loc>{SITE}{u}</loc></url>' for u in dict.fromkeys(urls)) + ''.join(f'<url><loc>{SITE}/{p["s"]}/</loc><lastmod>{p["d"]}</lastmod></url>' for p in P)
 open(os.path.join(OUT, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
 open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
-open(os.path.join(OUT, '_headers'), 'w').write('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n/wp-content/*\n  Cache-Control: public, max-age=31536000, immutable\n/thumbs/*\n  Cache-Control: public, max-age=604800\n/og/*\n  Cache-Control: public, max-age=604800\n')
+open(os.path.join(OUT, '_headers'), 'w').write('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n/wp-content/*\n  Cache-Control: public, max-age=31536000, immutable\n/thumbs/*\n  Cache-Control: public, max-age=604800\n/og/*\n  Cache-Control: public, max-age=604800\n/kits/*\n  Content-Type: text/plain; charset=utf-8\n  X-Robots-Tag: noindex\n  Cache-Control: public, max-age=300\n')
 rules = []
 for line in open(os.path.join(ROOT, 'src/_redirects')):
     rules.append(line.rstrip('\n'))
