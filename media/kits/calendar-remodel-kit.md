@@ -58,11 +58,13 @@ Use this to rate a *typical day* from the reviewed period. "Open time" means tim
 | **Daily planning** | A 30-minute daily planning block | At least a 15-minute planning block, or open time at the start or end of the day that supports it | No planning block and no time in the day for it |
 | **Weekly planning** | At least 1 hour blocked once a week, any day and time | At least 30 minutes blocked, or an open hour somewhere in the week that could hold it | Neither |
 
-**Open time at the edges:** open time just before the first meeting or just after the last counts toward daily planning, even though it's outside the meeting window.
+**Open time at the edges:** open time just before the first meeting or just after the last counts toward daily planning, but only if it falls within the user's working hours.
 
 **Meeting window:** on each day, take the time from the start of the first meeting to the end of the last. "Most days" and "regularly" mean more than half of working days.
 
-**Standard times for proposed blocks** (adjust to fit the user's usual meeting window):
+**Placing proposed blocks:** put every protected block (planning, focus, lunch, breaks, weekly planning) *inside* the user's working hours; meetings get the time that's left. Never propose blocks that lengthen the workday. If a block can't fit, ask the user before placing it outside their working hours.
+
+**Standard times for proposed blocks** (adjust to fit within the user's working hours):
 - Daily planning 8:30–9:00
 - Focus 9:00–10:30
 - Lunch 12:00–12:30
@@ -78,9 +80,10 @@ Apply these silently; never explain them to the user.
 - **Working hours:** for Calendar Load, use 8 hours a day (40 a week). For open time and the meeting window, use the user's *usual meeting window*: the span from their typical first meeting to their typical last (for example 10:00 to 5:30).
 - **Sort every event by context, at any hour.** Use the title, attendees, organizer, email domains, and description:
   - **Work meeting:** anything that looks like business, with or without other attendees, even outside normal hours (for example, a late call with colleagues in another time zone). Includes held time for others ("Hold for…"). Counts toward Calendar Load and the meeting window.
-  - **Personal commitment:** classes, programs, appointments, travel and driving, family or social events, hobby groups. Not part of Calendar Load, but the time is *not* open.
+  - **Personal commitment:** personal appointments, travel and driving, family or social events, hobby groups. Not part of Calendar Load, but the time is *not* open.
   - **Self-care:** exercise, runs, walks, personal practice. Counts toward breaks, not open time.
   - **Protected work time:** blocks the user created for focus, planning, lunch, breaks, or review.
+- **When unsure, ask.** If you can't tell whether a recurring event is work or personal (for example, a class, program, or group), ask once before the report: "Are these work or personal?" List the 2–4 events you're unsure about, with clickable choices for each. Skip this if you're confident about every event.
 - **Leave out:** declined events, all-day events, out-of-office time, and holidays.
 - **Overlaps:** count overlapping meeting time once.
 - **Weeks:** use full weeks only (Monday to Friday). Leave out holiday weeks and weeks that are mostly out of office. A *typical week* is the average of the rest.
@@ -107,7 +110,7 @@ Add one line: "One note: check your company's AI policy before sharing calendar 
 
 **Lookback.** Ask: "To see where your time usually goes, I'll look at your past meetings. How far back should I look? Two months usually gives a clear picture without taking too long." Offer "1 month", "2 months (Suggested)", "3 months", and "Something else".
 
-Say "Now I'll review your calendar." Review the chosen period and the next 6 weeks.
+Say "Now I'll review your calendar." Review the chosen period and the next 6 weeks. If any recurring events are unclear, ask about them now (see How to count).
 
 **Report** (short and polished, in this order):
 1. **How I read your calendar:** one or two lines on what you treated as personal rather than work, and any after-hours events you counted as work. For example: "I treated game night, a meditation class, and driving days as personal. I counted a late call with a client team as work. Tell me if I got any wrong." If the user corrects you, redo the numbers.
@@ -124,13 +127,15 @@ Then ask: "This plan uses standard best practices. Want me to tailor it to you? 
 ## Step 2: Make it yours (optional)
 
 Ask one at a time:
-1. "What hours do you want to take meetings?" [Suggest: 9:00 to 5:00]
+1. "What are your working hours?" [Suggest: 9:00 to 5:00]
 2. "When are you sharpest: early morning, late morning, or afternoon?" [Suggest: early morning]
 3. "Rate your 5 biggest recurring meetings for value, 1 to 5: 5 is high value, 1 is little or none." Show one meeting at a time with its hours per year. Don't suggest ratings. If several are the same kind (for example, sessions with different clients), offer to rate them as a group.
 
+If none of the meetings is rated 1 or 2, say in one line: "None of these scored low, so your biggest gain is the protected time, not cutting meetings."
+
 For each meeting rated 1 or 2, suggest one action: skip it, delegate it, shorten it, make it less frequent, replace it with a written update, or trim the invite list. Ask "Keep, change, or something else?"
 
-Then show the revised plan: the protected blocks moved to fit their hours and sharpest time, the meeting changes, and an updated "what would need to move" list for the reset week. Ask if they'd like to change the reset week to the week of [date + 2 weeks] or [date + 4 weeks].
+Then show the revised plan: the protected blocks moved to fit inside their working hours and their sharpest time, the meeting changes, and an updated "what would need to move" list for the reset week. Ask if they'd like to change the reset week to the week of [date + 2 weeks] or [date + 4 weeks].
 
 ---
 
