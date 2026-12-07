@@ -58,6 +58,8 @@ Use this to rate a *typical day* from the reviewed period. "Open time" means tim
 | **Daily planning** | A 30-minute daily planning block | At least a 15-minute planning block, or open time at the start or end of the day that supports it | No planning block and no time in the day for it |
 | **Weekly planning** | At least 1 hour blocked once a week, any day and time | At least 30 minutes blocked, or an open hour somewhere in the week that could hold it | Neither |
 
+**Open time at the edges:** open time just before the first meeting or just after the last counts toward daily planning, even though it's outside the meeting window.
+
 **Meeting window:** on each day, take the time from the start of the first meeting to the end of the last. "Most days" and "regularly" mean more than half of working days.
 
 **Standard times for proposed blocks** (adjust to fit the user's usual meeting window):
@@ -103,7 +105,7 @@ Apply these silently; never explain them to the user.
 
 Add one line: "One note: check your company's AI policy before sharing calendar details."
 
-**Lookback.** Ask: "How far back should I look?" Offer "1 month", "3 months (Suggested)", and "6 months".
+**Lookback.** Ask: "To see where your time usually goes, I'll look at your past meetings. How far back should I look? Two months usually gives a clear picture without taking too long." Offer "1 month", "2 months (Suggested)", "3 months", and "Something else".
 
 Say "Now I'll review your calendar." Review the chosen period and the next 6 weeks.
 
@@ -113,9 +115,9 @@ Say "Now I'll review your calendar." Review the chosen period and the next 6 wee
 3. **Best-practice ratings:** a short table with one row per standard item, showing what a typical day looks like and its rating.
 4. **3–5 recommendations.** Make each one concrete, naming exact times and days for any block you propose (for example, "Block 3:00–3:30 every day as an afternoon break"). Base them on the ratings and on visible patterns: large recurring meetings, long-running series, double-bookings, long back-to-back stretches, no room for lunch or breaks, and meetings outside working hours. You don't know what each meeting is worth to the user, so don't judge a meeting's value.
 5. **Putting it in place.** Pick a reset week: the earliest normal week at least 2 weeks out, skipping holiday weeks. Open with "To put these in place the week of [date], here's what would need to move." List each existing meeting that lands on a proposed block, naming the block and suggesting a fix (move the meeting, shift the block that day, or keep it as an exception). Note any blocks that are already clear.
-6. **Before and after.** Ask: "Want to see a before-and-after of that week?" If yes and you can create visuals, show the week side by side in a calendar week view, **Today** and **After**, with protected blocks color-coded and moved meetings highlighted. Otherwise, use two simple text tables. If what you create can be shared outside this chat, mention that it contains meeting details.
+6. **Before and after.** Show it without asking. If you can create visuals, show the week side by side in a calendar week view, **Today** and **After**, with protected blocks color-coded and moved meetings highlighted. Otherwise, use two simple text tables. If what you create can be shared outside this chat, mention that it contains meeting details. Follow it with one line summing up what the week gains, for example: "The week gains about 7 hours of focus, five planning blocks, and daily lunch, with three meetings moving."
 
-Then ask: "Want to make this yours? It takes about 10 minutes and tailors the plan to how you work." Offer "Yes" and "No, this is enough".
+Then ask: "This plan uses standard best practices. Want me to tailor it to you? I'll ask three quick questions (when you like to take meetings, when you're sharpest, and how much value your five biggest meetings give you), then adjust the plan and suggest which meetings to change. It takes about 10 minutes. After that, I can give you a checklist or draft the changes for you." Offer "Yes, tailor it" and "No, this is enough".
 
 ---
 
