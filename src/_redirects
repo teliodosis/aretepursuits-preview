@@ -10,10 +10,11 @@
 /schedule/session                 https://calendly.com/aretepursuits/session 301
 /schedule/session100              https://calendly.com/aretepursuits/session100 301
 /schedule/session200              https://calendly.com/aretepursuits/session200 301
+/schedule/session300              https://calendly.com/aretepursuits/session300 301
 /schedule/individual              https://calendly.com/aretepursuits/coaching-session-individual 301
 /schedule/disc                    https://calendly.com/aretepursuits/disc-debrief 301
 /schedule/consciousness           https://calendly.com/aretepursuits/consciousness 301
-/schedule/coaching-friends-family https://calendly.com/aretepursuits/coaching-friends-family 301
+/schedule/coaching-friends-family https://calendly.com/aretepursuits/session300 301
 /schedule/joe                     https://calendly.com/aretepursuits/intro-js 302
 
 # Old service pages

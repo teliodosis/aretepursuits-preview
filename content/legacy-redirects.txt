@@ -11,7 +11,8 @@
 /schedule/individual 301 https://calendly.com/aretepursuits/coaching-session-individual
 /schedule/disc 301 https://calendly.com/aretepursuits/disc-debrief
 /schedule/consciousness 301 https://calendly.com/aretepursuits/consciousness
-/schedule/coaching-friends-family 301 https://calendly.com/aretepursuits/coaching-friends-family
+/schedule/coaching-friends-family 301 https://calendly.com/aretepursuits/session300
+/schedule/session300 301 https://calendly.com/aretepursuits/session300
 /five-behaviors 301 https://aretepursuits.com/
 /everything-disc 301 https://aretepursuits.com/disc-facilitation
 /productivity-boot-camp 301 https://aretepursuits.com/
