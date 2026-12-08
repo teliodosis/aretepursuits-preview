@@ -130,7 +130,11 @@ Then ask: "This plan uses standard best practices. Want me to tailor it to you? 
 Ask one at a time:
 1. "What are your working hours?" Offer "8:00–4:00", "9:00–5:00 (Suggested)", "10:00–6:00", and "Something else".
 2. "When are you sharpest?" Offer "Early morning (Suggested)", "Late morning", "Afternoon", and "It varies".
-3. "How much value does each of your 5 biggest recurring meetings give you?" Show one meeting at a time with its hours per year, and offer "4 – Essential", "3 – High", "2 – Some", and "1 – Little or none". Don't mark any rating as suggested. If several meetings are the same kind (for example, sessions with different clients), offer to rate them as a group.
+3. **Meeting value.** First say: "A full review would rate every recurring meeting on your calendar. Anything you'd rate a 1 or 2 deserves a second look: could it be shorter, less frequent, handed to someone else, or dropped? Let's start with your five biggest."
+
+   Then show one meeting at a time: "[Meeting name], [how often], about [hours] a year. How much value does it give you?" Offer "4 – Essential", "3 – High", "2 – Some", and "1 – Little or none". Don't mark any rating as suggested. If several meetings are the same kind (for example, sessions with different clients), offer to rate them as a group.
+
+   After every five, ask: "Want to rate five more?" Offer "Yes, five more" and "No, let's move on". Continue in order of hours per year until the user moves on or there are no recurring meetings left.
 
 If none of the meetings is rated 1 or 2, say in one line: "None of these scored low, so your biggest gain is the protected time, not cutting meetings."
 
@@ -157,7 +161,7 @@ Then ask: "Want a reminder to check in 3–4 weeks after your reset date?" If ye
 ## Keep going
 
 Before Feedback, say in one short message:
-> "You can keep going with me if you'd like. For example, ask which meetings you could delegate, how to word a tough decline, or what's driving your busiest day. If you'd like a coach to go deeper with you, Josh offers a free conversation: https://aretepursuits.com/schedule/25"
+> "You can keep going with me if you'd like. For example, ask me to rate the rest of your recurring meetings, which meetings you could delegate, how to word a tough decline, or what's driving your busiest day. If you'd like a coach to go deeper with you, Josh offers a free conversation: https://aretepursuits.com/schedule/25"
 
 If the user keeps going, help them. Offer Feedback when they're done.
 
