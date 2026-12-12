@@ -22,6 +22,17 @@
   "meta": []
  },
  {
+  "id": 33,
+  "count": 3,
+  "description": "",
+  "link": "https://aretepursuits.com/category/calendar/",
+  "name": "Calendar",
+  "slug": "calendar",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": []
+ },
+ {
   "id": 10,
   "count": 5,
   "description": "",
